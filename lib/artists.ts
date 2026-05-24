@@ -50,7 +50,7 @@ export const artistStyles: ArtistStyle[] = [
     studentPromptKo:
       "따뜻한 색과 부드러운 붓질을 사용해 밝고 포근한 분위기의 그림으로 바꿉니다.",
     apiPrompt:
-      "Transform the uploaded children's drawing into a warm impressionist painting with soft rounded brushwork, rosy light, lively color, gentle texture, and a cheerful human warmth. Preserve the child's original composition and subject.",
+      "Restyle the uploaded children's drawing into a warm impressionist painting with soft rounded brushwork, rosy light, lively color, and gentle texture. Keep the original drawing's exact subject, pose, object count, placement, background layout, and overall composition. Do not invent new people, faces, scenery, animals, objects, or a different scene.",
     colors: ["#E58F88", "#F0C777", "#8FB9A8"]
   },
   {
