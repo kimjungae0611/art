@@ -32,15 +32,15 @@ export const artistStyles: ArtistStyle[] = [
     colors: ["#9FC7D9", "#E9D8A6", "#7DAA72"]
   },
   {
-    id: "cezanne",
-    nameKo: "세잔 느낌",
-    periodKo: "후기 인상주의",
-    shortKo: "단단한 형태와 색면",
+    id: "munch",
+    nameKo: "뭉크 느낌",
+    periodKo: "표현주의",
+    shortKo: "흔들리는 선과 강한 감정",
     studentPromptKo:
-      "사물의 모양을 단단한 덩어리처럼 보고, 색이 쌓인 면으로 차분하게 표현합니다.",
+      "흔들리는 선, 강한 색, 불안하거나 깊은 감정이 느껴지는 표현주의 그림으로 바꿉니다.",
     apiPrompt:
-      "Transform the uploaded children's drawing into a structured post-impressionist painting with solid geometric forms, layered planes of color, thoughtful composition, muted greens, ochres, and blues. Keep the original subject recognizable.",
-    colors: ["#6F8F72", "#C49A5A", "#5C6D8C"]
+      "Restyle the uploaded children's drawing into an expressionist painting inspired by late 19th century Nordic expressionism, with wavy contour lines, intense emotional color, dramatic sky-like gradients, simplified shapes, and a moody atmosphere. Keep the original drawing's exact subject, pose, object count, placement, background layout, and overall composition. Do not invent new people, faces, scenery, animals, objects, or a different scene.",
+    colors: ["#D84A3A", "#283B73", "#F0A23A"]
   },
   {
     id: "renoir",
@@ -98,15 +98,15 @@ export const artistStyles: ArtistStyle[] = [
     colors: ["#D4AF37", "#6B4E16", "#1D7874"]
   },
   {
-    id: "matisse",
-    nameKo: "마티스 느낌",
-    periodKo: "야수파",
-    shortKo: "대담한 색과 단순한 모양",
+    id: "dali",
+    nameKo: "달리 느낌",
+    periodKo: "초현실주의",
+    shortKo: "꿈처럼 낯선 장면",
     studentPromptKo:
-      "대담하고 밝은 색, 단순한 모양, 즐거운 장식 느낌으로 그림을 새롭게 표현합니다.",
+      "현실에서는 보기 어려운 꿈속 장면처럼, 길게 늘어진 형태와 신비로운 분위기로 바꿉니다.",
     apiPrompt:
-      "Transform the uploaded children's drawing into a joyful fauvist-inspired artwork with bold pure colors, simplified shapes, playful cut-paper feeling, decorative balance, and bright contrast. Keep the original subject readable.",
-    colors: ["#FF595E", "#8AC926", "#1982C4"]
+      "Restyle the uploaded children's drawing into a surrealist artwork inspired by dreamlike early 20th century surrealism, with precise painterly detail, strange perspective, elongated soft shapes, quiet desert-like light, mysterious shadows, and an imaginative dream atmosphere. Keep the original drawing's exact subject, pose, object count, placement, background layout, and overall composition. Do not add melting clocks, new faces, new animals, new objects, or a different scene unless they already exist in the original drawing.",
+    colors: ["#D9A441", "#3C6E71", "#C44536"]
   },
   {
     id: "picasso",
