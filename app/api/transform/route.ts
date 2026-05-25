@@ -65,6 +65,9 @@ export async function POST(request: NextRequest) {
       image: upload,
       prompt: [
         style.apiPrompt,
+        "For real photos and portraits, keep the visible person recognizable and preserve the original facial expression, hairstyle, clothing, pose, and framing.",
+        "Apply an age-appropriate classroom art style only; do not make the person older, younger, glamorous, romantic, scary, sexualized, or realistic in a different identity.",
+        "For children's photos, create a wholesome illustrated or painted version suitable for an elementary school art class.",
         "Do not add text, signatures, watermarks, logos, or brand marks.",
         "Make the final image suitable for elementary school art class."
       ].join(" "),

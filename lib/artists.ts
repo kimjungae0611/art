@@ -17,7 +17,7 @@ export const artistStyles: ArtistStyle[] = [
     studentPromptKo:
       "소용돌이치는 붓질과 강한 노랑, 파랑을 사용해 밤하늘처럼 움직임이 느껴지는 그림으로 바꿉니다.",
     apiPrompt:
-      "Transform the uploaded children's drawing into an expressive post-impressionist painting with swirling brush strokes, vivid yellows and blues, thick visible paint texture, dynamic movement, and a warm handmade art-class feeling. Preserve the main subject and composition from the original drawing.",
+      "Restyle the uploaded image into an expressive post-impressionist artwork with swirling brush strokes, vivid yellows and blues, thick visible paint texture, and dynamic movement. If the uploaded image is a real photo or portrait, preserve the same person, face shape, expression, hair, clothing, pose, and camera framing while changing only the art style. Keep the original subject, object count, placement, background layout, and overall composition. Do not invent a new person, new face, new body, new scenery, animals, objects, or a different scene.",
     colors: ["#F4C430", "#3157A6", "#F26938"]
   },
   {

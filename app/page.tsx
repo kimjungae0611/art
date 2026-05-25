@@ -152,6 +152,7 @@ export default function Home() {
               <div>
                 <strong>그림 파일 선택</strong>
                 <p>PNG, JPG, WebP 파일을 올릴 수 있어요.</p>
+                <p className="privacy-note">얼굴 사진은 본인 또는 보호자 허락을 받은 사진만 사용하세요.</p>
               </div>
             )}
           </label>
